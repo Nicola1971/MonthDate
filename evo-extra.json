@@ -2,7 +2,7 @@
   "name": "MonthDate",
   "type": "snippet",
   "name_in_evo": "MonthDate",
-  "category": "Manager",
+  "category": "Resources",
   "description": "Evolution snippet to format dates with localized month names",
   "author": "Nicola1971",
   "image": "assets/snippet/monthdate/thumb.webp"
